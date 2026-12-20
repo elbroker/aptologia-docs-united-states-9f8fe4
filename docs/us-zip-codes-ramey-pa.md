@@ -1,0 +1,12 @@
+# Ramey, PA ZIP Code: 16671 (Map)
+
+> The ZIP code for Ramey, PA is 16671, in Clearfield County. 411 people live in it.
+
+## What the data shows
+
+1. The ZIP code for Ramey, PA is 16671, in Clearfield County. 411 people live in it.
+2. What is the ZIP code for Ramey, PA? 16671.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/zip-codes/ramey-pa](https://www.aptologia.com/us/zip-codes/ramey-pa)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
